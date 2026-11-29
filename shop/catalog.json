@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:52:35.436Z",
+  "generatedAt": "2026-11-29T11:10:15.197Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -8887,6 +8887,204 @@
       ],
       "subgenres": [
         "Alt-Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx1qmf74y69y6",
+      "artist": "Limp Bizkit",
+      "album": "Chocolate Starfish And The Hot Dog Flavored Water",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000日版(UICS-1003)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Nu Metal"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx1qmf74i163a",
+      "artist": "Taylor Swift",
+      "album": "1989",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2014歐版(0602547071668)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Dance-Pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx1qmf74oo0jl",
+      "artist": "Carly Rae Jepsen",
+      "album": "Kiss",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2012歐版(0602537153541)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Dance-Pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx1qmf74neap4",
+      "artist": "Fugees (Refugee Camp)",
+      "album": "The Score",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996日版(SRCS 7965)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Hip-Hop/R&B"
+      ],
+      "subgenres": [
+        "Conscious Hip Hop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx1qmf74244uw",
+      "artist": "Bryan Adams",
+      "album": "18 Til I Die",
+      "price": "150",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996歐版(540 551-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Soft Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx1qmf74x28og",
+      "artist": "The Chainsmokers",
+      "album": "Memories... Do Not Open",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2017日版(SICP 5383)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Synth-Pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx1qmf74mpumq",
+      "artist": "Blur",
+      "album": "The Great Escape",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1995日版(TOCP-8633)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx1qmf74vi0uy",
+      "artist": "Code Red",
+      "album": "Scarlet",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1997英版(537 956-2)，台灣寶麗金進口，含限量帥酷造型卡",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Europop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx1qmf74igh4m",
+      "artist": "Bob Marley & The Wailers",
+      "album": "Exodus",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996日版(PHCR-4755)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Raggae"
       ],
       "reserved": false
     }
