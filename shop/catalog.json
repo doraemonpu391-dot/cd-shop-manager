@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:26:05.145Z",
+  "generatedAt": "2026-11-30T07:34:03.450Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -4291,28 +4291,6 @@
       "noPromo": false,
       "gift": false,
       "notes": "1995日版(TOCP-8701~02)，2CD，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mv26mlycq7sf3",
-      "artist": "John Lennon",
-      "album": "The John Lennon Collection",
-      "price": "150",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1989日版(TOCP-5923)，含英、日文歌詞解說",
       "sideLabel": false,
       "hasImage": true,
       "regions": [
