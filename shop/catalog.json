@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:10:15.197Z",
+  "generatedAt": "2026-11-30T07:15:58.980Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -1745,28 +1745,6 @@
       ],
       "subgenres": [
         "Post Punk"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mtbcjtcar5knb",
-      "artist": "The Offspring",
-      "album": "Conspiracy Of One",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2000亞版",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Punk"
       ],
       "reserved": false
     },
@@ -8865,28 +8843,6 @@
       ],
       "subgenres": [
         "New Wave"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwwch1l6ds7cd",
-      "artist": "The Smashing Pumpkins",
-      "album": "Mellon Collie And The Infinite Sadness",
-      "price": "500",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1995日版(VJCP-25203・4)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
       ],
       "reserved": false
     },
