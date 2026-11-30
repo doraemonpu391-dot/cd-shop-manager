@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:34:03.450Z",
+  "generatedAt": "2026-11-30T11:08:30.594Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9019,6 +9019,204 @@
       ],
       "subgenres": [
         "Raggae"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx3602tp08lz4",
+      "artist": "Brian Eno",
+      "album": "Ambient 1: Music for Airports",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2009歐版(50999 6 84523 2 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Ambient"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx3602tsct7cs",
+      "artist": "Brian Eno",
+      "album": "Music for Films",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994美版(EEGCD 5)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Ambient"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx3602tt0zewm",
+      "artist": "Brian Eno",
+      "album": "Thursday Afternoon",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2009歐版(50999 6 84537 2 5)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Ambient"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx3602ttys5z2",
+      "artist": "Natalie Cole",
+      "album": "Unforgettable With Love",
+      "price": "150",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1991美版(9 61049-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Jazz"
+      ],
+      "subgenres": [
+        "Smooth Jazz"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx3602ttaf4fh",
+      "artist": "Linkin Park",
+      "album": "A Thousand Suns",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2010日版(WPCR-13939)，Bonus Track，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Alt-Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx3602ttepp6u",
+      "artist": "Destiny's Child",
+      "album": "#1's",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2005日版(SICP 932)，Bonus Track，含英、日文歌詞解說，側標褪色",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Contemporary R&B"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx3602ttt62pb",
+      "artist": "Haim",
+      "album": "Days Are Gone",
+      "price": "450",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2013日版(UICP 1159)，Bonus Track，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx3602tt3v7s1",
+      "artist": "Fiona Apple",
+      "album": "When The Pawn...",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000日版(SRCS 2188)，Bonus Track，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Art Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx3602ttn07ob",
+      "artist": "Eths",
+      "album": "III",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2012歐版(SOM 255E)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Metal"
+      ],
+      "subgenres": [
+        "Heavy Metal"
       ],
       "reserved": false
     }
