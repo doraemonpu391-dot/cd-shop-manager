@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:39:36.801Z",
+  "generatedAt": "2026-12-01T12:13:07.257Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -8843,6 +8843,204 @@
       ],
       "subgenres": [
         "Heavy Metal"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx4nqtasdd36v",
+      "artist": "張震嶽",
+      "album": "秘密基地",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998台版(MSD-048)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "華語"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx4nqtasdlx6z",
+      "artist": "Macy Gray",
+      "album": "The Id",
+      "price": "150",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2001亞版(504089.2)，含中文歌詞",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Contemporary R&B"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx4nqtasda2ja",
+      "artist": "Blur",
+      "album": "Blur",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2005日版(TOCP-53569)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Britpop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx4nqtasskk3n",
+      "artist": "Faith No More",
+      "album": "The Real Thing",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1989美版(9 25878-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Alt Metal"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx4nqtasahqn4",
+      "artist": "David Bowie",
+      "album": "The Next Day",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2013歐版(88765 46192 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Art Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx4nqtas7e0xl",
+      "artist": "The Smashing Pumpkins",
+      "album": "Machina/The Machines of God",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000日版(VJCP-68165)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Alt-Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx4nqtaslp8qc",
+      "artist": "U.K.",
+      "album": "U.K.",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994美版(EGCD 35)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Prog Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx4nqtas93sux",
+      "artist": "Def Leppard",
+      "album": "Adrenalize",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1992美版(314 512 185-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Hard Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx4nqtas8t27f",
+      "artist": "Kings of Convenience",
+      "album": "Declaration of Dependence",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2009歐版(50999 3 06840 2 7)，台灣進口，全新未拆",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Folk Rock"
       ],
       "reserved": false
     }
