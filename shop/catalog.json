@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:08:30.594Z",
+  "generatedAt": "2026-12-01T05:39:36.801Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -231,28 +231,6 @@
       "reserved": false
     },
     {
-      "id": "mrn7ktvm0drhl",
-      "artist": "Depeche Mode",
-      "album": "Some Great Reward",
-      "price": "250",
-      "origPrice": "350",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2010歐版(CDXSTUMM19/0094637006221)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Synth-Pop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mrnrpba6kwicc",
       "artist": "Warpaint",
       "album": "Warpaint",
@@ -271,28 +249,6 @@
       ],
       "subgenres": [
         "Shoegaze"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mrq6y8xh7kh6u",
-      "artist": "Wham!",
-      "album": "The Final",
-      "price": "150",
-      "origPrice": "200",
-      "noPromo": false,
-      "gift": false,
-      "notes": "",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Synth-Pop"
       ],
       "reserved": false
     },
@@ -1129,28 +1085,6 @@
       ],
       "subgenres": [
         "Classic Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "msyb5xtzexg68",
-      "artist": "Difang 郭英男和馬蘭吟唱隊",
-      "album": "Circle Of Life",
-      "price": "100",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "封面冊本水傷（皺摺、無法翻越）、含回函卡",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "台語"
-      ],
-      "genres": [
-        "Enka/Traditional"
-      ],
-      "subgenres": [
-        "New Age"
       ],
       "reserved": false
     },
@@ -2405,28 +2339,6 @@
       ],
       "subgenres": [
         "Soft Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mtxbdzosymbkq",
-      "artist": "Mariah Carey",
-      "album": "Glitter",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2001日版(SRCS 2500)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Contemporary R&B"
       ],
       "reserved": false
     },
@@ -4261,28 +4173,6 @@
       "reserved": false
     },
     {
-      "id": "mv0nbya9pfiql",
-      "artist": "Paul Gilbert",
-      "album": "Flying Dog",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998日版(PHCR-83)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Hard Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mv0nbyaajbrvh",
       "artist": "The Beatles",
       "album": "Anthology 1",
@@ -5069,28 +4959,6 @@
       "reserved": false
     },
     {
-      "id": "mvidqp8rifeu4",
-      "artist": "The Cardigans",
-      "album": "First Band On The Moon",
-      "price": "120",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1996歐版(533 117-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mvj7dom0je2s7",
       "artist": "The Stone Roses",
       "album": "The Stone Roses",
@@ -5547,28 +5415,6 @@
       "reserved": false
     },
     {
-      "id": "mvquttw9kox2n",
-      "artist": "Pearl Jam",
-      "album": "Ten",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1991美版(ZK 47857)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Grunge"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mvquttw9crn1k",
       "artist": "Pearl Jam",
       "album": "Vs.",
@@ -5841,28 +5687,6 @@
       "noPromo": false,
       "gift": false,
       "notes": "2000台版(8573-85986-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Folk/Country"
-      ],
-      "subgenres": [
-        "New Age"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mvwdt6j3gkyxn",
-      "artist": "Enya",
-      "album": "Watermark",
-      "price": "70",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1989美版(9 24233-2)",
       "sideLabel": false,
       "hasImage": true,
       "regions": [
@@ -6515,28 +6339,6 @@
       "reserved": false
     },
     {
-      "id": "mw9h0t9nsvdsf",
-      "artist": "Portishead",
-      "album": "Dummy + Portishead",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2009台版(531 864-4)，2CD",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Trip Hop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mw9h0t9nhxwp3",
       "artist": "The Beatles",
       "album": "Revolver",
@@ -7021,28 +6823,6 @@
       "reserved": false
     },
     {
-      "id": "mwd3l07sdweat",
-      "artist": "Paramore",
-      "album": "Brand New Eyes",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2009歐版(7567895804)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwd3l07sohyww",
       "artist": "Fall Out Boy",
       "album": "Infinity on High",
@@ -7083,28 +6863,6 @@
       ],
       "subgenres": [
         "Funk Metal"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwd3l07sqs36v",
-      "artist": "Oasis",
-      "album": "Be Here Now",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1997日版(ESCA 6767)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Britpop"
       ],
       "reserved": false
     },
@@ -7417,28 +7175,6 @@
       "reserved": false
     },
     {
-      "id": "mwlyoje8v64ku",
-      "artist": "Sting",
-      "album": "Ten Summoner's Tales",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1993日版(POCM-1021)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwlyoje95pe8x",
       "artist": "Dr. Dre",
       "album": "2001",
@@ -7457,28 +7193,6 @@
       ],
       "subgenres": [
         "G-Funk"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwlyoje93qyo2",
-      "artist": "Pet Shop Boys",
-      "album": "Nightlife",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1999日版(TOCP-65333)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Synth-Pop"
       ],
       "reserved": false
     },
@@ -7633,28 +7347,6 @@
       ],
       "subgenres": [
         "Blues Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwncz7jy1mr4q",
-      "artist": "Enigma",
-      "album": "The Screen Behind the Mirror",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2000歐版(7243 8 48606 2 2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "New Age"
       ],
       "reserved": false
     },
@@ -8473,28 +8165,6 @@
       "reserved": false
     },
     {
-      "id": "mwt6qeucbq00u",
-      "artist": "Macy Gray",
-      "album": "On How Life Is",
-      "price": "150",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1999亞版(494423.2)，含2002 Sony廣告紙",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Funk/Soul"
-      ],
-      "subgenres": [
-        "Contemporary R&B"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwuhao9zpkp2q",
       "artist": "U2",
       "album": "War",
@@ -9023,28 +8693,6 @@
       "reserved": false
     },
     {
-      "id": "mx3602tp08lz4",
-      "artist": "Brian Eno",
-      "album": "Ambient 1: Music for Airports",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2009歐版(50999 6 84523 2 2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Ambient"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx3602tsct7cs",
       "artist": "Brian Eno",
       "album": "Music for Films",
@@ -9053,28 +8701,6 @@
       "noPromo": false,
       "gift": false,
       "notes": "1994美版(EEGCD 5)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Ambient"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx3602tt0zewm",
-      "artist": "Brian Eno",
-      "album": "Thursday Afternoon",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2009歐版(50999 6 84537 2 5)",
       "sideLabel": false,
       "hasImage": true,
       "regions": [
