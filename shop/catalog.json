@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:58:21.613Z",
+  "generatedAt": "2026-12-02T10:16:59.557Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9041,6 +9041,204 @@
       ],
       "subgenres": [
         "Folk Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx5z1jatcr0sm",
+      "artist": "Toto",
+      "album": "Toto IV",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1983歐版(CDCBS85529)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Soft Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx5z1jauc35a6",
+      "artist": "Roxy Music",
+      "album": "Avalon",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1982荷版(EGCD 50)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Art Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx5z1jauv73ht",
+      "artist": "Eric Clapton",
+      "album": "Unplugged",
+      "price": "150",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1992美版(9 45024-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Blues Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx5z1jau9ml0d",
+      "artist": "The Who",
+      "album": "The Who Sell Out",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002日版(UICY-2311)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Classic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx5z1jaurtjn9",
+      "artist": "Bob Dylan",
+      "album": "",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1997日版(SRCS 9240)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Folk/Country"
+      ],
+      "subgenres": [
+        "Folk"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx5z1jauzkucx",
+      "artist": "Bob Dylan",
+      "album": "Highway 61 Revisited",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996日版(SRCS 9074)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Folk/Country"
+      ],
+      "subgenres": [
+        "Folk Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx5z1jauruf6o",
+      "artist": "Explosions in the Sky",
+      "album": "All of a Sudden I Miss Everyone",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2007台版(WWRD-37)",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Post Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx5z1jau9zkba",
+      "artist": "Ride",
+      "album": "Carnival of Light",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994英版(CRECD 147)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Shoegaze"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx5z1jauv1xhs",
+      "artist": "The Beatles",
+      "album": "Magical Mystery Tour",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1987美版(CDP 7 48062 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Psychedelic Rock"
       ],
       "reserved": false
     }
