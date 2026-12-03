@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:16:59.557Z",
+  "generatedAt": "2026-12-03T09:05:42.099Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -7021,28 +7021,6 @@
       "reserved": false
     },
     {
-      "id": "mwhta7cr6tqbl",
-      "artist": "Neil Young",
-      "album": "After the Gold Rush",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "美版(2283-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Country Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwhta7crnceke",
       "artist": "Led Zeppelin",
       "album": "BBC Sessions",
@@ -9217,28 +9195,6 @@
       ],
       "subgenres": [
         "Shoegaze"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx5z1jauv1xhs",
-      "artist": "The Beatles",
-      "album": "Magical Mystery Tour",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1987美版(CDP 7 48062 2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Psychedelic Rock"
       ],
       "reserved": false
     }
