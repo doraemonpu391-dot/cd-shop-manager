@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:05:42.099Z",
+  "generatedAt": "2026-12-03T09:08:30.248Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -6819,28 +6819,6 @@
       ],
       "subgenres": [
         "Pop Punk"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwd3l07sohyww",
-      "artist": "Fall Out Boy",
-      "album": "Infinity on High",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2009日版(UICY-60030)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Emo"
       ],
       "reserved": false
     },
