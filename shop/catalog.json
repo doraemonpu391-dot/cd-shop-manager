@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:33:05.025Z",
+  "generatedAt": "2026-12-04T17:33:43.089Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9041,28 +9041,6 @@
       ],
       "subgenres": [
         "Jazz Fusion"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx7dov97db6qo",
-      "artist": "Gorillaz",
-      "album": "Demon Days",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2005台版(0946 3 11688 26)，含台版紙盒、小海報、小卡",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Trip Hop"
       ],
       "reserved": false
     },
