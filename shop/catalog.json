@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:08:30.248Z",
+  "generatedAt": "2026-12-04T06:33:59.320Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -1661,28 +1661,6 @@
       "reserved": false
     },
     {
-      "id": "mtbcjtcajcj28",
-      "artist": "Joy Division",
-      "album": "Closer",
-      "price": "450",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1989美版",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Post Punk"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mtbcjtca0azrq",
       "artist": "The Doors",
       "album": "Waiting For The Sun",
@@ -2995,28 +2973,6 @@
       "reserved": false
     },
     {
-      "id": "mub8kmp4oxqow",
-      "artist": "Ozzy Osbourne",
-      "album": "Blizzard Of Ozz",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2002日版(SICP-8035)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Metal"
-      ],
-      "subgenres": [
-        "Heavy Metal"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mub8kmp4d565y",
       "artist": "New Order",
       "album": "Get Ready",
@@ -3387,28 +3343,6 @@
       ],
       "subgenres": [
         "Classic Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mugpfyujfbf78",
-      "artist": "Sum 41",
-      "album": "All Killer No Filler",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2001日版(UICL 1007)，含影片內容Enhanced CD，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Punk"
       ],
       "reserved": false
     },
@@ -4301,28 +4235,6 @@
       ],
       "subgenres": [
         "Soft Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mv3psqr01n3v1",
-      "artist": "Limp Bizkit",
-      "album": "Chocolate Starfish And The Hot Dog Flavored Water",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2000台版(490 820-2)，含回函卡",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Nu Metal"
       ],
       "reserved": false
     },
@@ -7241,28 +7153,6 @@
       "reserved": false
     },
     {
-      "id": "mwncz7jyya133",
-      "artist": "Sum 41",
-      "album": "Does This Look Infected?",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2002歐版(063 561-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Punk"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwncz7jy73vdd",
       "artist": "James Blake",
       "album": "James Blake",
@@ -7549,28 +7439,6 @@
       "reserved": false
     },
     {
-      "id": "mwpurcy8nn658",
-      "artist": "Red Hot Chili Peppers",
-      "album": "The Getaway",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2016台版(9362-49201-5)，含中文歌詞",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwpurcy847h1j",
       "artist": "Neil Young",
       "album": "Tonight’s the Night",
@@ -7655,28 +7523,6 @@
       ],
       "subgenres": [
         "Indie Pop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwqnua8cfo0e5",
-      "artist": "King Crimson",
-      "album": "The Power to Believe",
-      "price": "500",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2003日版(UICE-1045)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Prog Rock"
       ],
       "reserved": false
     },
@@ -7897,28 +7743,6 @@
       ],
       "subgenres": [
         "Post Punk"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwrmw716g707u",
-      "artist": "Red Hot Chili Peppers",
-      "album": "One Hot Minute",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1995歐版(9362-45733-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
       ],
       "reserved": false
     },
@@ -8447,28 +8271,6 @@
       ],
       "subgenres": [
         "New Wave"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx1qmf74y69y6",
-      "artist": "Limp Bizkit",
-      "album": "Chocolate Starfish And The Hot Dog Flavored Water",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2000日版(UICS-1003)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Nu Metal"
       ],
       "reserved": false
     },
@@ -9173,6 +8975,182 @@
       ],
       "subgenres": [
         "Shoegaze"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx7dov978umai",
+      "artist": "Marilyn Manson",
+      "album": "Mechanical Animals",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998日版(MVCT-24036)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Alt-Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx7dov9779k91",
+      "artist": "Patti Smith",
+      "album": "Horses",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1997日版(BVCA-7394)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Art Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx7dov979xfgb",
+      "artist": "Jeff Beck",
+      "album": "Blow by Blow",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996日版(ESCA 7617)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Jazz Fusion"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx7dov97db6qo",
+      "artist": "Gorillaz",
+      "album": "Demon Days",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2005台版(0946 3 11688 26)，含台版紙盒、小海報、小卡",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Trip Hop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx7dov97g7se8",
+      "artist": "Broken Social Scene",
+      "album": "Forgiveness Rock Record",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2010台版(WWRD87)",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx7dov98zkmmp",
+      "artist": "Erykah Badu",
+      "album": "New Amerykah Part Two (Return of the Ankh)",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2010歐版(602527326764)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Hip-Hop/R&B"
+      ],
+      "subgenres": [
+        "Neo Soul"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx7dov9816w90",
+      "artist": "Madonna",
+      "album": "Bedtime Stories",
+      "price": "120",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994美版(9 45767-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Contemporary R&B"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mx7dov98totv6",
+      "artist": "MGMT",
+      "album": "Oracular Spectacular",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2008美版(88697195122)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Psychedelic Rock"
       ],
       "reserved": false
     }
