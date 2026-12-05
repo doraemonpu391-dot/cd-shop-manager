@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:33:43.089Z",
+  "generatedAt": "2026-12-05T12:00:14.808Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9129,6 +9129,204 @@
       ],
       "subgenres": [
         "Psychedelic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxad1w3xhdtmo",
+      "artist": "Bon Jovi",
+      "album": "Lost Highway",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2007台版(173 280-8)，含台版紙盒、中文歌詞小海報、暫借停車卡",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxad1w3y5gwuh",
+      "artist": "Dum Dum Girls",
+      "album": "Only in Dreams",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2011美版(SP950)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Dreampop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxad1w3y07aqc",
+      "artist": "The Beach Boys",
+      "album": "Pet Sounds",
+      "price": "700",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1999日版(TOCP-65255)，含英、日文歌詞，山下達郎撰寫解說，Bonus Track，",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Art Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxad1w3yovtys",
+      "artist": "Oasis",
+      "album": "Heathen Chemistry",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002台版(EK 86586)，含中文歌詞小海報",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Britpop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxad1w3yiziwy",
+      "artist": "Usher",
+      "album": "Confessions",
+      "price": "100",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2004台版(82876-52141-2)，含中文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Hip-Hop/R&B"
+      ],
+      "subgenres": [
+        "Contemporary R&B"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxad1w3yjozsa",
+      "artist": "The Chemical Brothers",
+      "album": "Dig Your Own Hole",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1997日版(VJCP-25292)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Big Beat"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxad1w3yw1uhl",
+      "artist": "Beck",
+      "album": "Sea Change",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002加版(0694933932)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxad1w3yw26d0",
+      "artist": "Earth, Wind & Fire",
+      "album": "The Best Of Earth, Wind & Fire Vol. 1",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994美版(CK 35647)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Disco"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxad1w3y42o7f",
+      "artist": "Miles Davis",
+      "album": "Kind of Blue",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1997美版(CK64935)，台灣新力進口",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Jazz"
+      ],
+      "subgenres": [
+        "Jazz"
       ],
       "reserved": false
     }
