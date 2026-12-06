@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:58:32.179Z",
+  "generatedAt": "2026-12-06T09:35:44.890Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -1573,28 +1573,6 @@
       "reserved": false
     },
     {
-      "id": "mta31n70tn30z",
-      "artist": "The Beatles",
-      "album": "Rubber Soul",
-      "price": "450",
-      "origPrice": "500",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998日版(TOCP-51116)，含英、日文歌詞及逐首解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Folk Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mta31n70g9ytc",
       "artist": "Rodrigo Y Gabriela",
       "album": "Rodrigo Y Gabriela",
@@ -2214,8 +2192,8 @@
       "id": "mtwy0pz3r9hl5",
       "artist": "The Beatles",
       "album": "With The Beatles",
-      "price": "500",
-      "origPrice": "",
+      "price": "350",
+      "origPrice": "500",
       "noPromo": false,
       "gift": false,
       "notes": "1987日版(CP32-5322)，含英、日文解說歌詞",
@@ -3347,28 +3325,6 @@
       "reserved": false
     },
     {
-      "id": "mugpfyuj7rrk6",
-      "artist": "Carpenters",
-      "album": "Now & Then",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998歐版",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Soft Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mugpfyujk2y00",
       "artist": "Mr.big",
       "album": "Hey Man",
@@ -4147,50 +4103,6 @@
       ],
       "subgenres": [
         "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mv26mlydegl0d",
-      "artist": "The Beatles",
-      "album": "Beatles For Sale",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1987美版(CDP 7 46438 2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mv26mlydxy64v",
-      "artist": "The Beatles",
-      "album": "With The Beatles",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1993日版(CP32-5322)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
       ],
       "reserved": false
     },
@@ -5173,28 +5085,6 @@
       "reserved": false
     },
     {
-      "id": "mvmaf1qxmix91",
-      "artist": "Red Hot Chili Peppers",
-      "album": "Blood Sugar Sex Magik",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1991日版(WPCP-4558)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mvmaf1qxltk83",
       "artist": "Third Eye Blind",
       "album": "Third Eye Blind",
@@ -5921,28 +5811,6 @@
       "reserved": false
     },
     {
-      "id": "mw69r6hb6cwak",
-      "artist": "Guns N' Roses",
-      "album": "Appetite For Destruction",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2002日版(UICY-2101)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Hard Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mw69r6hbzmcln",
       "artist": "The Who",
       "album": "Tommy",
@@ -6159,28 +6027,6 @@
       ],
       "subgenres": [
         "Britpop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mw7th4h93234r",
-      "artist": "The Beatles",
-      "album": "Sgt. Pepper's Lonely Hearts Club Band",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998日版(TOCP-51118)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Psychedelic Rock"
       ],
       "reserved": false
     },
@@ -7787,28 +7633,6 @@
       ],
       "subgenres": [
         "Indie Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwrmw716y2vc6",
-      "artist": "Guns N' Roses",
-      "album": "Use Your Illusion I",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1991美版(GEFD-24415)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Hard Rock"
       ],
       "reserved": false
     },
