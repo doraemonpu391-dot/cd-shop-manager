@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T09:35:44.890Z",
+  "generatedAt": "2026-12-06T12:05:03.113Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9151,6 +9151,204 @@
       ],
       "subgenres": [
         "Jazz"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxbsnxdumen14",
+      "artist": "Lauryn Hill",
+      "album": "The Miseducation of Lauryn Hill",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998日版(SRCS 8788)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Hip-Hop/R&B"
+      ],
+      "subgenres": [
+        "Conscious Hip Hop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxbsnxdurtdzw",
+      "artist": "王菲",
+      "album": "浮躁",
+      "price": "500",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996台版(70081)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "華語"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Mandopop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxbsnxduwpx3q",
+      "artist": "王靖雯",
+      "album": "迷",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994台版(70036)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "華語"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Mandopop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxbsnxduge0lb",
+      "artist": "Madonna",
+      "album": "Ray of Light",
+      "price": "120",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "9 47847-2",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Dance-Pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxbsnxduipcbg",
+      "artist": "Led Zeppelin",
+      "album": "Led Zeppelin III",
+      "price": "600",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2003日版(WPCR-11613)，含英、日文歌詞解說，復刻LP轉盤封面",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Classic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxbsnxdulsvwk",
+      "artist": "Traffic",
+      "album": "Mr. Fantasy",
+      "price": "550",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2003日版(UICY-9269)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Psychedelic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxbsnxdv30nj1",
+      "artist": "Traffic",
+      "album": "John Barleycorn Must Die",
+      "price": "600",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2003日版(UICY-9273)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Psychedelic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxbsnxdvyc1rv",
+      "artist": "Led Zeppelin",
+      "album": "Led Zeppelin II",
+      "price": "500",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2003日版(WPCR-11612)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Classic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxbsnxdv32om6",
+      "artist": "Thom Yorke",
+      "album": "The Eraser",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2006歐版(XLCD 200)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Art Rock"
       ],
       "reserved": false
     }
