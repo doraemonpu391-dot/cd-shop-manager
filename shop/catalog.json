@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:33:09.937Z",
+  "generatedAt": "2026-12-07T10:36:22.273Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -1021,28 +1021,6 @@
         "Pop Rock"
       ],
       "reserved": false
-    },
-    {
-      "id": "msvqwqjn1necf",
-      "artist": "Air",
-      "album": "Moon Safari",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998歐版",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Synth-Pop"
-      ],
-      "reserved": true
     },
     {
       "id": "msvqwqjnytz35",
@@ -7149,28 +7127,6 @@
       ],
       "subgenres": [
         "Contemporary R&B"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwordt37h6t6x",
-      "artist": "Erykah Badu",
-      "album": "Baduizm",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1997日版(MVCU-24001)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Funk/Soul"
-      ],
-      "subgenres": [
-        "Neo Soul"
       ],
       "reserved": false
     },
