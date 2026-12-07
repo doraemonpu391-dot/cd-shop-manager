@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:36:22.273Z",
+  "generatedAt": "2026-12-07T11:53:46.705Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9305,6 +9305,204 @@
       ],
       "subgenres": [
         "Art Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxd7p987xpnos",
+      "artist": "Various Artists",
+      "album": "Armageddon: The Album",
+      "price": "120",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998澳版(491384 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Soundtrack/Stage"
+      ],
+      "subgenres": [
+        "Soundtrack/Stage"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxd7p9884dvj7",
+      "artist": "Morrissey",
+      "album": "Ringleader of the Tormentors",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2006台版(ATKCD016)，台灣電台片",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Alt-Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxd7p988t4byf",
+      "artist": "Oasis",
+      "album": "Standing On The Shoulder Of Giants",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000台版(496844 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Britpop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxd7p988d2nla",
+      "artist": "Eagles",
+      "album": "One Of These Nights",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1990日版(7E-1039-2)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Classic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxd7p988jrgns",
+      "artist": "John Lennon",
+      "album": "Imagine",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1987日版(CP32-5451)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxd7p988vsxxu",
+      "artist": "Aerosmith",
+      "album": "Young Lust: The Aerosmith Anthology",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002台版(493 119-2A)，2CD，含中文歌詞、解說，台版紙盒，全新未拆封",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Hard Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxd7p988zbrba",
+      "artist": "No Doubt",
+      "album": "Everything in Time (B-Sides, Rarities, Remixes)",
+      "price": "150",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2004台版(986352-9)，Enhaced CD",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Ska"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxd7p9885w9ux",
+      "artist": "Adele",
+      "album": "21",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2011日版(XLCD520J)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Neo Soul"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxd7p988ftnal",
+      "artist": "Vampire Weekend",
+      "album": "Contra",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2010美版(XLCD429)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
       ],
       "reserved": false
     }
