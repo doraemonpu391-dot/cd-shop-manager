@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:53:46.705Z",
+  "generatedAt": "2026-12-07T12:17:15.462Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -4063,28 +4063,6 @@
       "reserved": false
     },
     {
-      "id": "mv26mlyd294n3",
-      "artist": "Foo Fighters",
-      "album": "There Is Nothing Left To Lose",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1999歐版(07863 67892 2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mv26mlydcznsb",
       "artist": "Bruce Springsteen",
       "album": "The Ghost Of Tom Joad",
@@ -6779,28 +6757,6 @@
       "reserved": false
     },
     {
-      "id": "mwlyoje8c7ofr",
-      "artist": "Foo Fighters",
-      "album": "The Colour And The Shape",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1997日版(TOCP-50186)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwlyoje82jwnl",
       "artist": "D12",
       "album": "D12 World",
@@ -7611,28 +7567,6 @@
       ],
       "subgenres": [
         "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwt6qeubs3f98",
-      "artist": "Foo Fighters",
-      "album": "Echoes, Silence, Patience & Grace",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2007美版(88697 11516-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
       ],
       "reserved": false
     },
@@ -8737,28 +8671,6 @@
       "reserved": false
     },
     {
-      "id": "mx5z1jau9zkba",
-      "artist": "Ride",
-      "album": "Carnival of Light",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1994英版(CRECD 147)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Shoegaze"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx7dov978umai",
       "artist": "Marilyn Manson",
       "album": "Mechanical Animals",
@@ -9063,28 +8975,6 @@
       ],
       "subgenres": [
         "Indie Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxad1w3yw26d0",
-      "artist": "Earth, Wind & Fire",
-      "album": "The Best Of Earth, Wind & Fire Vol. 1",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1994美版(CK 35647)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Funk/Soul"
-      ],
-      "subgenres": [
-        "Disco"
       ],
       "reserved": false
     },
