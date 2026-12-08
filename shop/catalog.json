@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:17:15.462Z",
+  "generatedAt": "2026-12-08T08:25:16.694Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -4367,28 +4367,6 @@
       ],
       "subgenres": [
         "Dance-Pop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mvaudu2jdy2n6",
-      "artist": "Eagles",
-      "album": "Eagles",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1988日版(20P2-2012)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Classic Rock"
       ],
       "reserved": false
     },
@@ -9261,28 +9239,6 @@
       ],
       "subgenres": [
         "Britpop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxd7p988d2nla",
-      "artist": "Eagles",
-      "album": "One Of These Nights",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1990日版(7E-1039-2)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Classic Rock"
       ],
       "reserved": false
     },
