@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:48:25.831Z",
+  "generatedAt": "2026-12-09T11:03:52.011Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9349,6 +9349,202 @@
       ],
       "subgenres": [
         "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxg0srpdcijp7",
+      "artist": "Broken Social Scene",
+      "album": "Broken Social Scene",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2005日版(PCCY-01759)，2CD，限量版，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxg0srpdfqysz",
+      "artist": "Broken Social Scene",
+      "album": "Broken Social Scene",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2005加版(A&C015)，2CD，限量版",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxg0srpdzcnmm",
+      "artist": "Marvin Gaye",
+      "album": "What's Going On",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1992日版(POCT-1822)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Soul"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxg0srpd2zrcf",
+      "artist": "Fall Out Boy",
+      "album": "Folie À Deux",
+      "price": "450",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2008日版(UICL-9074)，CD+DVD，含英、日文歌詞解說，小海報，狀況良好",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [],
+      "reserved": false
+    },
+    {
+      "id": "mxg0srpdu5f28",
+      "artist": "Van Halen",
+      "album": "1984",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1989日版(20P2-2618)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Hard Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxg0srpdfctwm",
+      "artist": "Soundgarden",
+      "album": "Badmotorfinger",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1991美版(75021 5374 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Grunge"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxg0srpdmqtrb",
+      "artist": "Metallica",
+      "album": "Metallica",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1991美版(9 61113-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Thrash Metal"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxg0srpeq8s1w",
+      "artist": "The Rolling Stones",
+      "album": "Black And Blue",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998日版(VJCP-18015)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Classic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxg0srpexrxoy",
+      "artist": "Prince",
+      "album": "1999",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1997歐版(7599-23720-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Funk/Soul"
       ],
       "reserved": false
     }
