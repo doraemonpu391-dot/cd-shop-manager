@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:23:28.802Z",
+  "generatedAt": "2026-12-10T19:45:10.978Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -337,28 +337,6 @@
       ],
       "subgenres": [
         "Lo-Fi"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mrq6y8xk2glck",
-      "artist": "Muse",
-      "album": "Black Holes & Revelations",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "台版紙盒",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
       ],
       "reserved": false
     },
@@ -3589,28 +3567,6 @@
       "reserved": false
     },
     {
-      "id": "mul8onk8b7ibq",
-      "artist": "Foo Fighters",
-      "album": "One By One",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2003日版(BVCP-27032)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mul8onk8qbjhh",
       "artist": "Shadow Gallery",
       "album": "Carved In Stone",
@@ -6537,28 +6493,6 @@
       "reserved": false
     },
     {
-      "id": "mwd3l07s1poj0",
-      "artist": "Gorillaz",
-      "album": "Gorillaz",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2002台版(7243 534488 0 6)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Trip Hop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwhta7cp6m3x7",
       "artist": "Björk",
       "album": "Gling-Glo",
@@ -6753,28 +6687,6 @@
       ],
       "subgenres": [
         "Classic Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwlyoje8jjdbw",
-      "artist": "Gorillaz",
-      "album": "Demon Days",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2005歐版(0946 346592 2 2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Trip Hop"
       ],
       "reserved": false
     },
