@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:21:50.105Z",
+  "generatedAt": "2026-12-10T19:23:28.802Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -6295,28 +6295,6 @@
       "reserved": false
     },
     {
-      "id": "mwaxaw9xdjlg8",
-      "artist": "Red Hot Chili Peppers",
-      "album": "Mother's Milk",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1995日版(TOCP-3162)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwc4pfn6o79hm",
       "artist": "Wham!",
       "album": "The Final",
@@ -7589,28 +7567,6 @@
       ],
       "subgenres": [
         "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwt6qeuczd7zj",
-      "artist": "Arctic Monkeys",
-      "album": "Favourite Worst Nightmare",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2007港版(WIGCD188A)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Indie Rock"
       ],
       "reserved": false
     },
@@ -9457,28 +9413,6 @@
       ],
       "subgenres": [
         "Soft Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxhjzzh83xmlp",
-      "artist": "Maroon 5",
-      "album": "Songs About Jane",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2007歐版(0823765000128)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
       ],
       "reserved": false
     },
