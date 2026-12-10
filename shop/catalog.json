@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:22:28.524Z",
+  "generatedAt": "2026-12-10T12:49:07.375Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9413,6 +9413,198 @@
       ],
       "subgenres": [
         "Funk/Soul"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxhjzzh4qwyan",
+      "artist": "Tears for Fears",
+      "album": "Elemental",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1993歐版(514875-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "New Wave"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxhjzzh752e9u",
+      "artist": "Mark Knopfler",
+      "album": "Golden Heart",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996歐版(514 732-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Soft Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxhjzzh83xmlp",
+      "artist": "Maroon 5",
+      "album": "Songs About Jane",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2007歐版(0823765000128)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxhjzzh8yga9p",
+      "artist": "Doves",
+      "album": "The Last Broadcast",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002歐版(HVNLP35CD)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxhjzzh8rayyg",
+      "artist": "Sting",
+      "album": "The Soul Cages",
+      "price": "120",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1991美版(75021 6405 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Soft Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxhjzzh82n74s",
+      "artist": "Chumbawamba",
+      "album": "Tubthumper",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998台版(7243 495238 21)",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [],
+      "genres": [],
+      "subgenres": [],
+      "reserved": false
+    },
+    {
+      "id": "mxhjzzh84b2zn",
+      "artist": "Sting",
+      "album": "Ten Summoner's Tales",
+      "price": "150",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1993歐版(540 075-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Soft Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxhjzzh8ex3vz",
+      "artist": "Sting",
+      "album": "Mercury Falling",
+      "price": "120",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996歐版(540 486 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Soft Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxhjzzh8mrrzn",
+      "artist": "Macy Gray",
+      "album": "On How Life Is",
+      "price": "150",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1999美版(EK 69490)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Contemporary R&B"
       ],
       "reserved": false
     }
