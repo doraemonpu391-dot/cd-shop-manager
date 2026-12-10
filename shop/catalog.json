@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:00:49.734Z",
+  "generatedAt": "2026-12-10T09:22:28.524Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -6889,28 +6889,6 @@
       "reserved": false
     },
     {
-      "id": "mwncz7jy0fiuv",
-      "artist": "Rhye",
-      "album": "Woman",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2013歐版(3716952)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Indie Pop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwncz7jy73vdd",
       "artist": "James Blake",
       "album": "James Blake",
@@ -8341,28 +8319,6 @@
       "reserved": false
     },
     {
-      "id": "mx4nqtasda2ja",
-      "artist": "Blur",
-      "album": "Blur",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2005日版(TOCP-53569)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Britpop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx4nqtasskk3n",
       "artist": "Faith No More",
       "album": "The Real Thing",
@@ -8469,28 +8425,6 @@
       ],
       "subgenres": [
         "Hard Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx4nqtas8t27f",
-      "artist": "Kings of Convenience",
-      "album": "Declaration of Dependence",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2009歐版(50999 3 06840 2 7)，台灣進口，全新未拆",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Folk Rock"
       ],
       "reserved": false
     },
@@ -8781,28 +8715,6 @@
       "reserved": false
     },
     {
-      "id": "mx7dov98totv6",
-      "artist": "MGMT",
-      "album": "Oracular Spectacular",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2008美版(88697195122)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Psychedelic Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxad1w3xhdtmo",
       "artist": "Bon Jovi",
       "album": "Lost Highway",
@@ -8865,28 +8777,6 @@
       ],
       "subgenres": [
         "Art Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxad1w3yovtys",
-      "artist": "Oasis",
-      "album": "Heathen Chemistry",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2002台版(EK 86586)，含中文歌詞小海報",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Britpop"
       ],
       "reserved": false
     },
@@ -9393,28 +9283,6 @@
       ],
       "subgenres": [
         "Indie Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxg0srpdzcnmm",
-      "artist": "Marvin Gaye",
-      "album": "What's Going On",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1992日版(POCT-1822)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Funk/Soul"
-      ],
-      "subgenres": [
-        "Soul"
       ],
       "reserved": false
     },
