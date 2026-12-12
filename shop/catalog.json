@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:32:33.297Z",
+  "generatedAt": "2026-12-12T12:43:42.538Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9627,6 +9627,204 @@
       ],
       "subgenres": [
         "Pop Punk"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxkeooxi73oxk",
+      "artist": "Metallica",
+      "album": "...And Justice for All",
+      "price": "500",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1988美版(9 60812-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Metal"
+      ],
+      "subgenres": [
+        "Thrash Metal"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxkeooxi6ktx1",
+      "artist": "Oasis",
+      "album": "(What's the Story) Morning Glory?",
+      "price": "500",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1995台版(481020 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Britpop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxkeooxjrztiq",
+      "artist": "Metallica",
+      "album": "Metallica",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1991歐版(510 022-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Metal"
+      ],
+      "subgenres": [
+        "Thrash Metal"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxkeooxjzr3wf",
+      "artist": "The Flaming Lips",
+      "album": "Yoshimi Battles The Pink Robots",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002歐版(9362-48141-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Psychedelic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxkeooxj6a383",
+      "artist": "Sex Pistols",
+      "album": "Never Mind the Bollocks, Here's the Sex Pistols",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1999日版(TOCP-53098)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Punk"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxkeooxjkvv8h",
+      "artist": "Yes",
+      "album": "Close to the Edge",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994美版(82666-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Prog Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxkeooxjzkha6",
+      "artist": "Elvis Costello",
+      "album": "When I Was Cruel",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002日版(UICL-1017)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Alt-Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxkeooxjf34n3",
+      "artist": "XTC",
+      "album": "English Settlement",
+      "price": "500",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1984英版(CDV2223)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "New Wave"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxkeooxjn8kzh",
+      "artist": "Oasis",
+      "album": "Dig Out Your Soul",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2008歐版(RKIDCD51)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Britpop"
       ],
       "reserved": false
     }
