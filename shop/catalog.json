@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:32:10.360Z",
+  "generatedAt": "2026-12-12T12:32:09.571Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -4235,28 +4235,6 @@
       ],
       "subgenres": [
         "Post Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mv5734a8muf94",
-      "artist": "Madonna",
-      "album": "Celebration",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2009台版(9362-49729-6)，2CD",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Dance-Pop"
       ],
       "reserved": false
     },
