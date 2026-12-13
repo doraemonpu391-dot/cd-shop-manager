@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:33:11.622Z",
+  "generatedAt": "2026-12-13T12:39:22.875Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -8998,28 +8998,6 @@
       "reserved": false
     },
     {
-      "id": "mxg0srpdmqtrb",
-      "artist": "Metallica",
-      "album": "Metallica",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1991美版(9 61113-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Thrash Metal"
-      ],
-      "reserved": true
-    },
-    {
       "id": "mxg0srpeq8s1w",
       "artist": "The Rolling Stones",
       "album": "Black And Blue",
@@ -9256,28 +9234,6 @@
       "reserved": false
     },
     {
-      "id": "mxiwotrsre5wx",
-      "artist": "The Beatles",
-      "album": "Abbey Road",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1987美版(CDP 7 46446 2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
-      ],
-      "reserved": true
-    },
-    {
       "id": "mxiwotrs7wc3l",
       "artist": "Stereophonics",
       "album": "Pull the Pin",
@@ -9364,28 +9320,6 @@
         "Pop Rock"
       ],
       "reserved": false
-    },
-    {
-      "id": "mxiwotrsboq2x",
-      "artist": "Sade",
-      "album": "Love Deluxe",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1992美版(EK 53178)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Funk/Soul"
-      ],
-      "subgenres": [
-        "Smooth Jazz"
-      ],
-      "reserved": true
     },
     {
       "id": "mxiwotrscuegi",
