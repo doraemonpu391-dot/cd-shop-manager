@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:58:21.268Z",
+  "generatedAt": "2026-12-13T12:04:30.244Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -1327,28 +1327,6 @@
       ],
       "subgenres": [
         "Dance-Pop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mt4dlkq6uhjk4",
-      "artist": "Enigma",
-      "album": "Love Sensuality Devotion (The Greatest Hits)",
-      "price": "100",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "New Age"
       ],
       "reserved": false
     },
@@ -5107,28 +5085,6 @@
       "reserved": false
     },
     {
-      "id": "mvt6yzjdp7rq8",
-      "artist": "Oasis",
-      "album": "Be Here Now",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1997台版(488187 2)，含英搖樂團介紹、綠洲團員小海報",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Britpop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mvt6yzjd3pewx",
       "artist": "Sade",
       "album": "Diamond Life",
@@ -7791,28 +7747,6 @@
       "reserved": false
     },
     {
-      "id": "mx1qmf74i163a",
-      "artist": "Taylor Swift",
-      "album": "1989",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2014歐版(0602547071668)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Dance-Pop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx1qmf74oo0jl",
       "artist": "Carly Rae Jepsen",
       "album": "Kiss",
@@ -9407,28 +9341,6 @@
       ],
       "subgenres": [
         "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxiwotrs6edrs",
-      "artist": "Guns N' Roses",
-      "album": "Use Your Illusion I",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1991美版(GEFD-24415)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Hard Rock"
       ],
       "reserved": false
     },
