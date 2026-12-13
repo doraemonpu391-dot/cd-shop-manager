@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:37:03.351Z",
+  "generatedAt": "2026-12-13T21:31:02.335Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -1866,28 +1866,6 @@
       "noPromo": false,
       "gift": false,
       "notes": "1990日版(POCP-1518)，日本限定精選輯",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Hard Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mtlgs7scihrsf",
-      "artist": "Van Halen",
-      "album": "Diver Down",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1988日版(20P2-2034)，含英、日文歌詞解說",
       "sideLabel": false,
       "hasImage": true,
       "regions": [
@@ -6382,28 +6360,6 @@
       "reserved": false
     },
     {
-      "id": "mwhta7cr6ncfv",
-      "artist": "Dream Theater",
-      "album": "Metropolis Pt. 2: Scenes from a Memory + Through Her Eyes EP",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1999台版(62546-2)，CD+EP，含台版紙盒、中文介紹",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Metal"
-      ],
-      "subgenres": [
-        "Prog Metal"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwhta7cr8xxe6",
       "artist": "Muse",
       "album": "Origin of Symmetry",
@@ -7262,28 +7218,6 @@
       "reserved": false
     },
     {
-      "id": "mwrmw7168eld4",
-      "artist": "Maroon 5",
-      "album": "Songs About Jane",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2004台版(82876-63228-2)，含台版紙盒、中文歌詞介紹海報",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwt6qeubzi2hm",
       "artist": "Primal Scream",
       "album": "Riot City Blues",
@@ -7336,50 +7270,6 @@
       "noPromo": false,
       "gift": false,
       "notes": "1988美版(CD 3170)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwuhao9zpkp2q",
-      "artist": "U2",
-      "album": "War",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1993日版(PHCR-4703)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwuhao9zwtn6s",
-      "artist": "U2",
-      "album": "Boy",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1993日版(PHCR-4701)，含英、日文歌詞解說",
       "sideLabel": false,
       "hasImage": true,
       "regions": [
@@ -8094,50 +7984,6 @@
       ],
       "subgenres": [
         "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx4nqtaslp8qc",
-      "artist": "U.K.",
-      "album": "U.K.",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1994美版(EGCD 35)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Prog Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx4nqtas93sux",
-      "artist": "Def Leppard",
-      "album": "Adrenalize",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1992美版(314 512 185-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Hard Rock"
       ],
       "reserved": false
     },
@@ -9064,28 +8910,6 @@
       "reserved": false
     },
     {
-      "id": "mxhjzzh752e9u",
-      "artist": "Mark Knopfler",
-      "album": "Golden Heart",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1996歐版(514 732-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Soft Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxhjzzh8yga9p",
       "artist": "Doves",
       "album": "The Last Broadcast",
@@ -9296,28 +9120,6 @@
       ],
       "subgenres": [
         "Soundtrack/Stage"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxiwotrs2rvkl",
-      "artist": "Asia",
-      "album": "Asia",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1988日版(20P2-2076)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
       ],
       "reserved": false
     },
