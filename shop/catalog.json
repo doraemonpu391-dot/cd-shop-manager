@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:43:42.538Z",
+  "generatedAt": "2026-12-13T10:36:36.722Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9826,6 +9826,198 @@
       "subgenres": [
         "Britpop"
       ],
+      "reserved": false
+    },
+    {
+      "id": "mxlpl4w0g440v",
+      "artist": "Pink Floyd",
+      "album": "A Momentary Lapse of Reason",
+      "price": "450",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1987日版(32DP 820)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Prog Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxlpl4w0h58sx",
+      "artist": "Pavement",
+      "album": "Terror Twilight",
+      "price": "500",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1999日版(APCY 8470)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxlpl4w0e9wf2",
+      "artist": "The Album Leaf",
+      "album": "Into the Blue Again",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2006日版(PCD-22267)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxlpl4w001mwt",
+      "artist": "Led Zeppelin",
+      "album": "BBC Sessions",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1997日版(AMCY-2401~2)，2CD，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Hard Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxlpl4w0k6jve",
+      "artist": "Tom Waits",
+      "album": "Mule Variations",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1999日版(ESCA 7457)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Art Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxlpl4w0ms3el",
+      "artist": "The Police",
+      "album": "Synchronicity",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1985德版(393 735-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxlpl4w0dk2nw",
+      "artist": "Marilyn Manson",
+      "album": "The Golden Age of Grotesque",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2003歐版(9800065)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Industrial Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxlpl4w0mgo7j",
+      "artist": "Genesis",
+      "album": "Selling England by the Pound",
+      "price": "450",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994加版(CD 82675)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Prog Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxlpl4w00cfys",
+      "artist": "Guns N' Roses",
+      "album": "Appetite for Destruction",
+      "price": "",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1987美版(24148-2)，台灣環球進口",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [],
+      "genres": [],
+      "subgenres": [],
       "reserved": false
     }
   ],
