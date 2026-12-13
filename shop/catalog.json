@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:06:24.778Z",
+  "generatedAt": "2026-12-13T12:33:11.622Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -23,29 +23,6 @@
         "Blues Rock"
       ],
       "reserved": true
-    },
-    {
-      "id": "mr9lfw79lv567",
-      "artist": "Carole King",
-      "album": "Her Greatest Hits (Songs Of Long Ago)",
-      "price": "120",
-      "origPrice": "200",
-      "noPromo": false,
-      "gift": false,
-      "genre": "Rock",
-      "notes": "",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
-      ],
-      "reserved": false
     },
     {
       "id": "mr9lfw79o2h76",
@@ -403,28 +380,6 @@
       ],
       "subgenres": [
         "Indie Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mrrj1ibty2nk3",
-      "artist": "Alain Boublil & Claude Michel Schönberg",
-      "album": "Highlights From Les Misérables: The International Cast Recording",
-      "price": "100",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1988 BMG發行，含原文及中譯歌詞本",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Soundtrack/Stage"
-      ],
-      "subgenres": [
-        "Musical"
       ],
       "reserved": false
     },
@@ -3079,28 +3034,6 @@
       ],
       "subgenres": [
         "Britpop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mue1mgi17h8bm",
-      "artist": "The Peter Malick Group Featuring Norah Jones",
-      "album": "New York City",
-      "price": "120",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2003台版，含中、英文歌詞",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Jazz"
-      ],
-      "subgenres": [
-        "Jazz"
       ],
       "reserved": false
     },
