@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:41:25.750Z",
+  "generatedAt": "2026-12-13T11:18:38.906Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -8711,72 +8711,6 @@
       ],
       "subgenres": [
         "Jazz"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxbsnxdumen14",
-      "artist": "Lauryn Hill",
-      "album": "The Miseducation of Lauryn Hill",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998日版(SRCS 8788)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Hip-Hop/R&B"
-      ],
-      "subgenres": [
-        "Conscious Hip Hop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxbsnxdurtdzw",
-      "artist": "王菲",
-      "album": "浮躁",
-      "price": "500",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1996台版(70081)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "華語"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Mandopop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxbsnxduwpx3q",
-      "artist": "王靖雯",
-      "album": "迷",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1994台版(70036)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "華語"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Mandopop"
       ],
       "reserved": false
     },
