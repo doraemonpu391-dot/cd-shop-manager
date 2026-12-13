@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:36:36.722Z",
+  "generatedAt": "2026-12-13T10:41:25.750Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -10008,16 +10008,22 @@
       "id": "mxlpl4w00cfys",
       "artist": "Guns N' Roses",
       "album": "Appetite for Destruction",
-      "price": "",
+      "price": "400",
       "origPrice": "",
       "noPromo": false,
       "gift": false,
       "notes": "1987美版(24148-2)，台灣環球進口",
       "sideLabel": true,
       "hasImage": true,
-      "regions": [],
-      "genres": [],
-      "subgenres": [],
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Hard Rock"
+      ],
       "reserved": false
     }
   ],
