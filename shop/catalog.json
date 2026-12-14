@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:31:02.335Z",
+  "generatedAt": "2026-12-14T17:57:51.314Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -44,29 +44,6 @@
       ],
       "subgenres": [
         "Hard Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mr9lfw790umle",
-      "artist": "Cheap Trick",
-      "album": "Woke Up With A Monster",
-      "price": "100",
-      "origPrice": "200",
-      "noPromo": false,
-      "gift": false,
-      "genre": "Rock",
-      "notes": "日版",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Power Pop"
       ],
       "reserved": false
     },
@@ -292,28 +269,6 @@
       ],
       "subgenres": [
         "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mrq6y8xk60igq",
-      "artist": "Mus",
-      "album": "Dominar La Fame (Canciones 1996-2004)",
-      "price": "150",
-      "origPrice": "200",
-      "noPromo": false,
-      "gift": false,
-      "notes": "",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Lo-Fi"
       ],
       "reserved": false
     },
@@ -1128,28 +1083,6 @@
       ],
       "subgenres": [
         "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mt042t1t1hgse",
-      "artist": "Yngwie Malmsteen",
-      "album": "Eclipse",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Hard Rock"
       ],
       "reserved": false
     },
@@ -2020,28 +1953,6 @@
       "noPromo": false,
       "gift": false,
       "notes": "1994波麗佳音台版(PCTD-60041)",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Metal"
-      ],
-      "subgenres": [
-        "Heavy Metal"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mtvgdjswj0xez",
-      "artist": "Yngwie J. Malmsteen's Rising Force",
-      "album": "War To End All Wars",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2000日本先行發售日版(PCCY-01483)，含英、日文解說歌詞，日版限定Bonus Track",
       "sideLabel": true,
       "hasImage": true,
       "regions": [
@@ -4260,28 +4171,6 @@
       "reserved": false
     },
     {
-      "id": "mvaudu2ml3ae7",
-      "artist": "The White Stripes",
-      "album": "Icky Thump",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2007美版(162940-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Garage Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mvaudu2m7g5oo",
       "artist": "Earth, Wind & Fire",
       "album": "Gratitude",
@@ -6316,28 +6205,6 @@
       "reserved": false
     },
     {
-      "id": "mwd3l07sg8p7u",
-      "artist": "Prince",
-      "album": "Chaos and Disorder",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1996歐版(9362-46317-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Funk/Soul"
-      ],
-      "subgenres": [
-        "Funk/Soul"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwhta7cp6m3x7",
       "artist": "Björk",
       "album": "Gling-Glo",
@@ -7570,28 +7437,6 @@
       "reserved": false
     },
     {
-      "id": "mx1qmf74oo0jl",
-      "artist": "Carly Rae Jepsen",
-      "album": "Kiss",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2012歐版(0602537153541)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Dance-Pop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx1qmf74neap4",
       "artist": "Fugees (Refugee Camp)",
       "album": "The Score",
@@ -7768,28 +7613,6 @@
       "reserved": false
     },
     {
-      "id": "mx3602ttaf4fh",
-      "artist": "Linkin Park",
-      "album": "A Thousand Suns",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2010日版(WPCR-13939)，Bonus Track，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx3602ttepp6u",
       "artist": "Destiny's Child",
       "album": "#1's",
@@ -7878,28 +7701,6 @@
       "reserved": false
     },
     {
-      "id": "mx4nqtasdd36v",
-      "artist": "張震嶽",
-      "album": "秘密基地",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998台版(MSD-048)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "華語"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Indie Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx4nqtasdlx6z",
       "artist": "Macy Gray",
       "album": "The Id",
@@ -7966,28 +7767,6 @@
       "reserved": false
     },
     {
-      "id": "mx4nqtas7e0xl",
-      "artist": "The Smashing Pumpkins",
-      "album": "Machina/The Machines of God",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2000日版(VJCP-68165)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx5z1jatcr0sm",
       "artist": "Toto",
       "album": "Toto IV",
@@ -8028,28 +7807,6 @@
       ],
       "subgenres": [
         "Art Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx5z1jauv73ht",
-      "artist": "Eric Clapton",
-      "album": "Unplugged",
-      "price": "150",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1992美版(9 45024-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Blues Rock"
       ],
       "reserved": false
     },
@@ -8866,28 +8623,6 @@
       "reserved": false
     },
     {
-      "id": "mxg0srpexrxoy",
-      "artist": "Prince",
-      "album": "1999",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1997歐版(7599-23720-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Funk/Soul"
-      ],
-      "subgenres": [
-        "Funk/Soul"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxhjzzh4qwyan",
       "artist": "Tears for Fears",
       "album": "Elemental",
@@ -9076,28 +8811,6 @@
       ],
       "subgenres": [
         "Indie Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxiwotrsw7ady",
-      "artist": "Linkin Park",
-      "album": "Hybrid Theory",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2000美版(9 47755-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Nu Metal"
       ],
       "reserved": false
     },
@@ -9516,28 +9229,6 @@
       ],
       "subgenres": [
         "Prog Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxlpl4w00cfys",
-      "artist": "Guns N' Roses",
-      "album": "Appetite for Destruction",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1987美版(24148-2)，台灣環球進口",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Hard Rock"
       ],
       "reserved": false
     }
