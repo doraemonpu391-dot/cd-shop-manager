@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:44:59.514Z",
+  "generatedAt": "2026-12-16T11:17:28.323Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -1637,28 +1637,6 @@
       "reserved": false
     },
     {
-      "id": "mth8eiyd9us7d",
-      "artist": "Pet Shop Boys",
-      "album": "Very",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1993日版(TOCP-8065)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Synth-Pop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mth8eiyhpsg7p",
       "artist": "Boom Boom Satellites",
       "album": "On",
@@ -1853,28 +1831,6 @@
       ],
       "subgenres": [
         "Indie Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mtpglg5wo557j",
-      "artist": "Yes",
-      "album": "90125",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1996日版(AMCY-4042)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
       ],
       "reserved": false
     },
@@ -4907,28 +4863,6 @@
       "reserved": false
     },
     {
-      "id": "mvt6yzjdef1he",
-      "artist": "Avril Lavigne",
-      "album": "The Best Damn Thing",
-      "price": "150",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2007台版(88697 03774-2)，含台版紙盒、中文歌詞",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Punk"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mvt6yzjd683ep",
       "artist": "The Cardigans",
       "album": "First Band on the Moon",
@@ -6447,28 +6381,6 @@
       "reserved": false
     },
     {
-      "id": "mwncz7jy73vdd",
-      "artist": "James Blake",
-      "album": "James Blake",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2011歐版(ATLAS02CD)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Neo Soul"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwncz7jy8xqnh",
       "artist": "Jeff Beck",
       "album": "Flash",
@@ -6799,28 +6711,6 @@
       "reserved": false
     },
     {
-      "id": "mwqnua8cpxpsk",
-      "artist": "King Crimson",
-      "album": "In the Court of the Crimson King",
-      "price": "500",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1990日版(VJCP-2301)，Robert Fripp親自混音，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Prog Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwqnua8cblkna",
       "artist": "Suede",
       "album": "Singles",
@@ -7081,28 +6971,6 @@
       ],
       "subgenres": [
         "Blues Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwt6qeucqmhpw",
-      "artist": "Blink-182",
-      "album": "Blink-182",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2003日版(UICF-1018)，Bonus Track，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Punk"
       ],
       "reserved": false
     },
@@ -7921,28 +7789,6 @@
       "reserved": false
     },
     {
-      "id": "mx7dov979xfgb",
-      "artist": "Jeff Beck",
-      "album": "Blow by Blow",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1996日版(ESCA 7617)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Jazz Fusion"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx7dov97g7se8",
       "artist": "Broken Social Scene",
       "album": "Forgiveness Rock Record",
@@ -8247,28 +8093,6 @@
       ],
       "subgenres": [
         "Classic Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxbsnxdv32om6",
-      "artist": "Thom Yorke",
-      "album": "The Eraser",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2006歐版(XLCD 200)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Art Rock"
       ],
       "reserved": false
     },
