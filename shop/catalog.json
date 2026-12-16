@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:37:34.607Z",
+  "generatedAt": "2026-12-16T08:10:28.433Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -4105,28 +4105,6 @@
       "reserved": false
     },
     {
-      "id": "mv5734a8f5ro6",
-      "artist": "Madonna",
-      "album": "Confessions On A Dance Floor",
-      "price": "120",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2005歐版(9362-49460-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Dance-Pop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mvaudu2muknbv",
       "artist": "The Cranberries",
       "album": "Bury The Hatchet",
@@ -7921,28 +7899,6 @@
       "reserved": false
     },
     {
-      "id": "mx7dov978umai",
-      "artist": "Marilyn Manson",
-      "album": "Mechanical Animals",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998日版(MVCT-24036)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx7dov9779k91",
       "artist": "Patti Smith",
       "album": "Horses",
@@ -8203,28 +8159,6 @@
       ],
       "subgenres": [
         "Jazz"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxbsnxduge0lb",
-      "artist": "Madonna",
-      "album": "Ray of Light",
-      "price": "120",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "9 47847-2",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Dance-Pop"
       ],
       "reserved": false
     },
@@ -8619,28 +8553,6 @@
       ],
       "subgenres": [
         "Grunge"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxg0srpeq8s1w",
-      "artist": "The Rolling Stones",
-      "album": "Black And Blue",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998日版(VJCP-18015)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Classic Rock"
       ],
       "reserved": false
     },
@@ -9075,28 +8987,6 @@
       ],
       "subgenres": [
         "Britpop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxlpl4w0g440v",
-      "artist": "Pink Floyd",
-      "album": "A Momentary Lapse of Reason",
-      "price": "450",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1987日版(32DP 820)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Prog Rock"
       ],
       "reserved": false
     },
