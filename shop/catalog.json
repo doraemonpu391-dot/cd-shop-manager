@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:53:20.966Z",
+  "generatedAt": "2026-12-16T18:34:08.614Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9009,28 +9009,6 @@
       ],
       "subgenres": [
         "Funk/Soul"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxq4eah7mjd1j",
-      "artist": "Noel Gallagher's High Flying Birds",
-      "album": "Noel Gallagher's High Flying Birds",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2011日版(SICP 3277)，日版首版，全新未拆，Bonus Track，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
       ],
       "reserved": false
     },
