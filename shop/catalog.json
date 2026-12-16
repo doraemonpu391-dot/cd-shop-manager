@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:31:04.094Z",
+  "generatedAt": "2026-12-16T12:42:16.395Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -8943,6 +8943,204 @@
       ],
       "subgenres": [
         "Prog Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxq4eah7mm6do",
+      "artist": "Oasis",
+      "album": "Be Here Now",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1997日版(ESCA 6767)，日版首版，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Britpop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxq4eah7sn41l",
+      "artist": "Queen",
+      "album": "Greatest Hits",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994日版(TOCP-8284)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Classic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxq4eah7oe5zz",
+      "artist": "Earth, Wind & Fire",
+      "album": "The Best of Earth, Wind & Fire Vol. I",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1995日版(SRCS 9004)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Funk/Soul"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxq4eah7mjd1j",
+      "artist": "Noel Gallagher's High Flying Birds",
+      "album": "Noel Gallagher's High Flying Birds",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2011日版(SICP 3277)，日版首版，全新未拆，Bonus Track，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Alt-Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxq4eah7803p6",
+      "artist": "OutKast",
+      "album": "Stankonia",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2006日版(BVCQ 27018)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Hip Hop"
+      ],
+      "subgenres": [
+        "Pop Rap"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxq4eah7opp75",
+      "artist": "Cyndi Lauper",
+      "album": "She's So Unusual",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1988日版(25・8P-5092)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxq4eah7c3axg",
+      "artist": "Cyndi Lauper",
+      "album": "A Night to Remember",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1989日版(25·8P-5230)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxq4eah7ms3vn",
+      "artist": "The Offspring",
+      "album": "Ixnay on the Hombre",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1997日版(ESCA 6570)，日版首版，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Punk"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxq4eah78v0zo",
+      "artist": "The Offspring",
+      "album": "Conspiracy of One",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000日版(ESCA 8247)，日版首版，Bonus Track，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Punk"
       ],
       "reserved": false
     }
