@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:45:47.821Z",
+  "generatedAt": "2026-12-17T12:26:04.507Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -7789,28 +7789,6 @@
       "reserved": false
     },
     {
-      "id": "mx7dov98zkmmp",
-      "artist": "Erykah Badu",
-      "album": "New Amerykah Part Two (Return of the Ankh)",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2010歐版(602527326764)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Hip-Hop/R&B"
-      ],
-      "subgenres": [
-        "Neo Soul"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx7dov9816w90",
       "artist": "Madonna",
       "album": "Bedtime Stories",
@@ -9119,6 +9097,204 @@
       ],
       "subgenres": [
         "Pop Punk"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxrj9b54hvyae",
+      "artist": "Björk",
+      "album": "Selmasongs",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000台版(549204-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Soundtrack/Stage"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxrj9b54ehlke",
+      "artist": "Enigma",
+      "album": "The Screen Behind the Mirror",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000台版(7243 8 48606 2 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "New Age"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxrj9b55lrt6t",
+      "artist": "Papa Roach",
+      "album": "Lovehatetragedy",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002歐版(450 382-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Nu Metal"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxrj9b558u34b",
+      "artist": "David Bowie",
+      "album": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "price": "600",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1999日版(TOCP-65308)，24-bit音源，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Glam Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxrj9b55jeczn",
+      "artist": "Ozzy Osbourne",
+      "album": "Bark at the Moon",
+      "price": "650",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1991日版(SRCS-6148)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Metal"
+      ],
+      "subgenres": [
+        "Heavy Metal"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxrj9b55sdzay",
+      "artist": "Rhapsody",
+      "album": "Legendary Tales",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002台版(LMP9710001)",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Metal"
+      ],
+      "subgenres": [
+        "Power Metal"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxrj9b55vdt0l",
+      "artist": "Bat for Lashes",
+      "album": "Fur and Gold",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "00946 398200 23",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxrj9b55qaiva",
+      "artist": "Annie Lennox",
+      "album": "Diva",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1992歐版(PD 75326)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Synth-Pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxrj9b550ykzf",
+      "artist": "Tracy Chapman",
+      "album": "Crossroads",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1989美版(9 60888-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Folk Rock"
       ],
       "reserved": false
     }
