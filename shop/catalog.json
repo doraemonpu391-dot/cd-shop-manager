@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:52:20.179Z",
+  "generatedAt": "2026-12-19T10:00:16.110Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -8485,28 +8485,6 @@
       "reserved": false
     },
     {
-      "id": "mxkeooxi6ktx1",
-      "artist": "Oasis",
-      "album": "(What's the Story) Morning Glory?",
-      "price": "500",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1995台版(481020 2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Britpop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxkeooxjrztiq",
       "artist": "Metallica",
       "album": "Metallica",
@@ -8811,28 +8789,6 @@
       ],
       "subgenres": [
         "Prog Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxq4eah7mm6do",
-      "artist": "Oasis",
-      "album": "Be Here Now",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1997日版(ESCA 6767)，日版首版，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Britpop"
       ],
       "reserved": false
     },
@@ -9251,28 +9207,6 @@
       ],
       "subgenres": [
         "Emo"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxu74r0439ibs",
-      "artist": "Avril Lavigne",
-      "album": "Let Go",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2002台版(74321-96205-2)，含影片內容Enhanced CD，含台版紙盒、中文相冊介紹歌詞本",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Punk"
       ],
       "reserved": false
     },
