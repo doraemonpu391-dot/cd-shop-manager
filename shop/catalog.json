@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:49:04.892Z",
+  "generatedAt": "2026-12-19T09:49:34.615Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9211,28 +9211,6 @@
       "reserved": false
     },
     {
-      "id": "mxu74r0418f6e",
-      "artist": "My Chemical Romance",
-      "album": "Three Cheers for Sweet Revenge",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2004美版(48615-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Emo"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxu74r04dwfiy",
       "artist": "Avril Lavigne",
       "album": "My World",
@@ -9273,28 +9251,6 @@
       ],
       "subgenres": [
         "Emo"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxu74r04w445t",
-      "artist": "Green Day",
-      "album": "21st Century Breakdown",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2009歐版(9362-49802-1)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Punk"
       ],
       "reserved": false
     },
