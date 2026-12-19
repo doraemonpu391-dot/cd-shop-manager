@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:26:04.507Z",
+  "generatedAt": "2026-12-19T09:09:54.968Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -3841,28 +3841,6 @@
       "reserved": false
     },
     {
-      "id": "mv3psqr0fzj8v",
-      "artist": "Red Hot Chili Peppers",
-      "album": "Stadium Arcadium",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2006歐版(49996-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mv3psqr02kt8d",
       "artist": "The Beatles",
       "album": "1967-1970",
@@ -5299,28 +5277,6 @@
       ],
       "subgenres": [
         "Heavy Metal"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mw4ww2mfvn7cc",
-      "artist": "New Order",
-      "album": "Substance",
-      "price": "500",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1999歐版(3984-28227-2)，2CD，台版側標",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "New Wave"
       ],
       "reserved": false
     },
@@ -6843,28 +6799,6 @@
       "reserved": false
     },
     {
-      "id": "mwrmw71695bki",
-      "artist": "Travis",
-      "album": "The Invisible Band",
-      "price": "120",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2001亞版(ISM 503050 2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Soft Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwrmw716g7oka",
       "artist": "Gang of Four",
       "album": "Entertainment!",
@@ -7763,28 +7697,6 @@
       ],
       "subgenres": [
         "Art Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx7dov97g7se8",
-      "artist": "Broken Social Scene",
-      "album": "Forgiveness Rock Record",
-      "price": "250",
-      "origPrice": "300",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2010台版(WWRD87)",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Indie Rock"
       ],
       "reserved": false
     },
@@ -9295,6 +9207,204 @@
       ],
       "subgenres": [
         "Folk Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxu74r04b5g1w",
+      "artist": "Green Day",
+      "album": "Kerplunk",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1995美版(LOOKOUT#46CD)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Punk"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxu74r041ju40",
+      "artist": "My Chemical Romance",
+      "album": "The Black Parade",
+      "price": "450",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2006台版(9362-44427-2)，含周邊小卡、中文歌詞",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Emo"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxu74r0418f6e",
+      "artist": "My Chemical Romance",
+      "album": "Three Cheers for Sweet Revenge",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2004美版(48615-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Emo"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxu74r048eqvd",
+      "artist": "The Offspring",
+      "album": "Americana",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998日版(ESCA 7393)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Punk"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxu74r04dwfiy",
+      "artist": "Avril Lavigne",
+      "album": "My World",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2003台版(82876-56826-2)，紙盒精裝1CD+2VCD",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Punk"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxu74r04xmmx5",
+      "artist": "Fall Out Boy",
+      "album": "Infinity on High",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2007台版(171 464-3A)，含台版紙盒、中文歌詞",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Emo"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxu74r04w445t",
+      "artist": "Green Day",
+      "album": "21st Century Breakdown",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2009歐版(9362-49802-1)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Punk"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxu74r0439ibs",
+      "artist": "Avril Lavigne",
+      "album": "Let Go",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002台版(74321-96205-2)，含影片內容Enhanced CD，含台版紙盒、中文相冊介紹歌詞本",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Punk"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mxu74r04y7jbz",
+      "artist": "Sum 41",
+      "album": "Chuck",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2004日版(UICL-1044)，日本先行発売首版，含日版限定Bonus Track，英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Punk"
       ],
       "reserved": false
     }
