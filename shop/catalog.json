@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:09:54.968Z",
+  "generatedAt": "2026-12-19T09:43:09.200Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -1728,8 +1728,8 @@
       "id": "mtio6dnehgc18",
       "artist": "The Offspring",
       "album": "Smash",
-      "price": "250",
-      "origPrice": "",
+      "price": "200",
+      "origPrice": "250",
       "noPromo": false,
       "gift": false,
       "notes": "1994美版",
@@ -9233,28 +9233,6 @@
       "reserved": false
     },
     {
-      "id": "mxu74r041ju40",
-      "artist": "My Chemical Romance",
-      "album": "The Black Parade",
-      "price": "450",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2006台版(9362-44427-2)，含周邊小卡、中文歌詞",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Emo"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxu74r0418f6e",
       "artist": "My Chemical Romance",
       "album": "Three Cheers for Sweet Revenge",
@@ -9273,28 +9251,6 @@
       ],
       "subgenres": [
         "Emo"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxu74r048eqvd",
-      "artist": "The Offspring",
-      "album": "Americana",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998日版(ESCA 7393)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Punk"
       ],
       "reserved": false
     },
