@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:43:09.200Z",
+  "generatedAt": "2026-12-19T09:49:04.892Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -7455,28 +7455,6 @@
       ],
       "subgenres": [
         "Heavy Metal"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx4nqtasdd36v",
-      "artist": "張震嶽",
-      "album": "秘密基地",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998台版(MSD-048)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "華語"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Indie Rock"
       ],
       "reserved": false
     },
