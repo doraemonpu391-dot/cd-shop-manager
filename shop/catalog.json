@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:04:57.540Z",
+  "generatedAt": "2026-12-21T06:07:38.173Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -3580,7 +3580,7 @@
       "subgenres": [
         "Pop Punk"
       ],
-      "reserved": true
+      "reserved": false
     },
     {
       "id": "mutr8ehnx0jic",
@@ -4749,28 +4749,6 @@
       ],
       "subgenres": [
         "Art Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mvp0e3zb2c0nh",
-      "artist": "Gorillaz",
-      "album": "Plastic Beach",
-      "price": "450",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2010日版(TOCP-66951)，含英、日文歌詞解說，小海報",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Trip Hop"
       ],
       "reserved": false
     },
@@ -7261,28 +7239,6 @@
       "reserved": false
     },
     {
-      "id": "mx1qmf74mpumq",
-      "artist": "Blur",
-      "album": "The Great Escape",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1995日版(TOCP-8633)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Indie Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mx1qmf74vi0uy",
       "artist": "Code Red",
       "album": "Scarlet",
@@ -8617,28 +8573,6 @@
       "reserved": false
     },
     {
-      "id": "mxkeooxjn8kzh",
-      "artist": "Oasis",
-      "album": "Dig Out Your Soul",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2008歐版(RKIDCD51)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Britpop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxlpl4w0h58sx",
       "artist": "Pavement",
       "album": "Terror Twilight",
@@ -9230,7 +9164,7 @@
       "subgenres": [
         "Pop Punk"
       ],
-      "reserved": false
+      "reserved": true
     },
     {
       "id": "mxvsknevi2qs7",
@@ -9340,7 +9274,7 @@
       "subgenres": [
         "Pop Punk"
       ],
-      "reserved": false
+      "reserved": true
     },
     {
       "id": "mxvsknewoxsim",
