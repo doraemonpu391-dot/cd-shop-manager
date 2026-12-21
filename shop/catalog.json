@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:07:38.173Z",
+  "generatedAt": "2026-12-21T12:37:56.566Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -4171,28 +4171,6 @@
       "reserved": false
     },
     {
-      "id": "mvce2bav7yvgb",
-      "artist": "Metallica",
-      "album": "Death Magnetic",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2008歐版(00602517737266)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Metal"
-      ],
-      "subgenres": [
-        "Thrash Metal"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mvce2bavjk1ry",
       "artist": "Bruce Springsteen",
       "album": "Born In The U.S.A.",
@@ -6205,28 +6183,6 @@
       "reserved": false
     },
     {
-      "id": "mwlyoje8c040u",
-      "artist": "Led Zeppelin",
-      "album": "Led Zeppelin",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1995日版(AMCY-4005)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Classic Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwlyoje95pe8x",
       "artist": "Dr. Dre",
       "album": "2001",
@@ -6653,28 +6609,6 @@
       "noPromo": false,
       "gift": false,
       "notes": "1999日版(VJCP-68035)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Classic Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwqnua8cs02xp",
-      "artist": "The Rolling Stones",
-      "album": "Goats Head Soup",
-      "price": "450",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1999日版(VJCP-68033)，含英、日文歌詞解說，羊頭湯藝術卡",
       "sideLabel": true,
       "hasImage": true,
       "regions": [
@@ -8136,28 +8070,6 @@
         "Rock"
       ],
       "subgenres": [],
-      "reserved": false
-    },
-    {
-      "id": "mxg0srpdu5f28",
-      "artist": "Van Halen",
-      "album": "1984",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1989日版(20P2-2618)，含英、日文歌詞解說",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Hard Rock"
-      ],
       "reserved": false
     },
     {
