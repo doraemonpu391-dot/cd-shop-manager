@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:37:56.566Z",
+  "generatedAt": "2026-12-22T12:38:08.429Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -3995,28 +3995,6 @@
       "reserved": false
     },
     {
-      "id": "mv5734a8q9mng",
-      "artist": "Björk",
-      "album": "Homogenic",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1997日版(POCP-7275)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Experimental"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mv5734a83jf7s",
       "artist": "Bette Midler",
       "album": "Experience The Divine (Greatest Hits)",
@@ -4511,28 +4489,6 @@
       "reserved": false
     },
     {
-      "id": "mvmaf1qxbpn32",
-      "artist": "UNKLE",
-      "album": "Psyence Fiction",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1998美版(314-540-970-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "Trip Hop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mvmaf1qxzb2gs",
       "artist": "Public Enemy",
       "album": "It Takes A Nation Of Millions To Hold Us Back",
@@ -4837,28 +4793,6 @@
       ],
       "subgenres": [
         "Europop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mvuji5ra2qu20",
-      "artist": "Squarepusher",
-      "album": "Feed Me Weird Things",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1996英版(CAT037CD)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Electronic"
-      ],
-      "subgenres": [
-        "IDM"
       ],
       "reserved": false
     },
@@ -8339,28 +8273,6 @@
       "noPromo": false,
       "gift": false,
       "notes": "1988美版(9 60812-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Metal"
-      ],
-      "subgenres": [
-        "Thrash Metal"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxkeooxjrztiq",
-      "artist": "Metallica",
-      "album": "Metallica",
-      "price": "400",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1991歐版(510 022-2)",
       "sideLabel": false,
       "hasImage": true,
       "regions": [
