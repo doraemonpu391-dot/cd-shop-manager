@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:48:22.599Z",
+  "generatedAt": "2026-12-24T07:11:19.839Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -1307,28 +1307,6 @@
       "reserved": false
     },
     {
-      "id": "mt5o7k0591603",
-      "artist": "David Bowie",
-      "album": "The Man Who Sold The World",
-      "price": "500",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1999歐版",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Glam Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mt77v8c7tjdj8",
       "artist": "Paul McCartney",
       "album": "Driving Rain",
@@ -1743,28 +1721,6 @@
       ],
       "subgenres": [
         "Punk"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mtk2sg56dgntp",
-      "artist": "The Police",
-      "album": "Reggatta De Blanc",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1988美版",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Classic Rock"
       ],
       "reserved": false
     },
@@ -2494,8 +2450,8 @@
       "id": "mu41zfz466og6",
       "artist": "Sade",
       "album": "Promise",
-      "price": "400",
-      "origPrice": "",
+      "price": "300",
+      "origPrice": "400",
       "noPromo": false,
       "gift": false,
       "notes": "1985日版(32・8P-103)，含英、日文歌詞解說",
@@ -4599,28 +4555,6 @@
       "reserved": false
     },
     {
-      "id": "mvmaf1qxltk83",
-      "artist": "Third Eye Blind",
-      "album": "Third Eye Blind",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1997美版(62012-2)，含台灣環球回函卡",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mvnkefmisbubq",
       "artist": "Damien Rice",
       "album": "O/B-Sides",
@@ -4727,28 +4661,6 @@
       ],
       "subgenres": [
         "Grunge"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mvt6yzjd3pewx",
-      "artist": "Sade",
-      "album": "Diamond Life",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1992歐版(CD 26044)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Funk/Soul"
-      ],
-      "subgenres": [
-        "Smooth Jazz"
       ],
       "reserved": false
     },
@@ -6025,28 +5937,6 @@
       ],
       "subgenres": [
         "Pop Punk"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mwhta7cr9dyyx",
-      "artist": "The Cranberries",
-      "album": "No Need to Argue",
-      "price": "150",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1994美版(314-524 050-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Alt-Rock"
       ],
       "reserved": false
     },
@@ -7657,28 +7547,6 @@
       "reserved": false
     },
     {
-      "id": "mxad1w3y42o7f",
-      "artist": "Miles Davis",
-      "album": "Kind of Blue",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1997美版(CK64935)，台灣新力進口",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Jazz"
-      ],
-      "subgenres": [
-        "Jazz"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxbsnxduipcbg",
       "artist": "Led Zeppelin",
       "album": "Led Zeppelin III",
@@ -8877,28 +8745,6 @@
       ],
       "subgenres": [
         "Synth-Pop"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxrj9b550ykzf",
-      "artist": "Tracy Chapman",
-      "album": "Crossroads",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1989美版(9 60888-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Folk Rock"
       ],
       "reserved": false
     },
