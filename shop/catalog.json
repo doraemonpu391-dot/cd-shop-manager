@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:33:50.815Z",
+  "generatedAt": "2026-12-24T12:51:01.566Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9031,6 +9031,204 @@
       ],
       "subgenres": [
         "Pop Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my1k8cyjqhkpe",
+      "artist": "Don McLean",
+      "album": "American Pie",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1987英版(CDP 7-46555-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Folk Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my1k8cyjulfzm",
+      "artist": "Cyndi Lauper",
+      "album": "Merry Christmas... Have a Nice Life",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998美版(EK 69611)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Pop Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my1k8cyjgomyz",
+      "artist": "Mariah Carey",
+      "album": "Merry Christmas",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994日版(SRCS 7492)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Contemporary R&B"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my1k8cyjn86a2",
+      "artist": "山下達郎",
+      "album": "Christmas Eve",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000日版(WPCV-10034)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "日本"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "City Pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my1k8cyjva2vm",
+      "artist": "山下達郎/竹內瑪利亞",
+      "album": "X'mas Songs",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1999日版(WQCV-50)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "日本"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "J-pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my1k8cyju802p",
+      "artist": "Bon Jovi",
+      "album": "Crush",
+      "price": "120",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000台版(542 561-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my1k8cyjefwhn",
+      "artist": "Guns N' Roses",
+      "album": "Use Your Illusion I",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1991日版(MVCG-43)，含英、日文歌詞解說，近全新",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Hard Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my1k8cyjm9lqk",
+      "artist": "Queen",
+      "album": "Jewels",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2004日版(TOCP-67318)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Classic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my1k8cyjzswhm",
+      "artist": "Jamiroquai",
+      "album": "Travelling Without Moving",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996日版(ESCA 6556)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Acid Jazz"
       ],
       "reserved": false
     }
