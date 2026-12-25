@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:51:01.566Z",
+  "generatedAt": "2026-12-25T10:50:13.335Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -5039,28 +5039,6 @@
       "reserved": false
     },
     {
-      "id": "mw4ww2mf4jofh",
-      "artist": "Green Day",
-      "album": "Nimrod.",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1997日版(WPCR-1601)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Punk"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mw4ww2mfueh6i",
       "artist": "Ozzy Osbourne",
       "album": "Randy Rhoads Tribute",
@@ -6557,28 +6535,6 @@
       "reserved": false
     },
     {
-      "id": "mwrmw7160n6pa",
-      "artist": "Green Day",
-      "album": "Dookie",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1994美版(9 45529-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Punk"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwrmw716v3yxf",
       "artist": "Beth Gibbons & Rustin Man",
       "album": "Out of Season",
@@ -6971,28 +6927,6 @@
       ],
       "subgenres": [
         "Soft Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mx1qmf74x28og",
-      "artist": "The Chainsmokers",
-      "album": "Memories... Do Not Open",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2017日版(SICP 5383)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Synth-Pop"
       ],
       "reserved": false
     },
@@ -7679,28 +7613,6 @@
       "reserved": false
     },
     {
-      "id": "mxd7p988t4byf",
-      "artist": "Oasis",
-      "album": "Standing On The Shoulder Of Giants",
-      "price": "250",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2000台版(496844 2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Britpop"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxd7p988jrgns",
       "artist": "John Lennon",
       "album": "Imagine",
@@ -8353,28 +8265,6 @@
       "reserved": false
     },
     {
-      "id": "mxlpl4w0ms3el",
-      "artist": "The Police",
-      "album": "Synchronicity",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1985德版(393 735-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxlpl4w0dk2nw",
       "artist": "Marilyn Manson",
       "album": "The Golden Age of Grotesque",
@@ -8415,28 +8305,6 @@
       ],
       "subgenres": [
         "Prog Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mxq4eah7sn41l",
-      "artist": "Queen",
-      "album": "Greatest Hits",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1994日版(TOCP-8284)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Classic Rock"
       ],
       "reserved": false
     },
@@ -8749,28 +8617,6 @@
       "reserved": false
     },
     {
-      "id": "mxu74r04b5g1w",
-      "artist": "Green Day",
-      "album": "Kerplunk",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1995美版(LOOKOUT#46CD)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Punk"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mxu74r04dwfiy",
       "artist": "Avril Lavigne",
       "album": "My World",
@@ -9031,28 +8877,6 @@
       ],
       "subgenres": [
         "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "my1k8cyjqhkpe",
-      "artist": "Don McLean",
-      "album": "American Pie",
-      "price": "350",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1987英版(CDP 7-46555-2)",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Folk Rock"
       ],
       "reserved": false
     },
