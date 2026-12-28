@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:44:21.273Z",
+  "generatedAt": "2026-12-28T10:03:31.374Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9031,6 +9031,204 @@
       ],
       "subgenres": [
         "Classic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my740djbt8t2m",
+      "artist": "宇多田ヒカル",
+      "album": "Distance",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2001日版(TOCT-24601)",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "日本"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "J-pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my740djedxi7o",
+      "artist": "宇多田ヒカル",
+      "album": "Deep River",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002台版(724354034626)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "日本"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "J-pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my740djfpmw4f",
+      "artist": "宇多田ヒカル",
+      "album": "First Love",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1999台版(7243 499942 25)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "日本"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "J-pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my740djf8pqlk",
+      "artist": "Tracy Chapman",
+      "album": "New Beginning",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1995美版(61850-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Folk Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my740djflhmq1",
+      "artist": "Tracy Chapman",
+      "album": "Tracy Chapman",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1988美版(9 60774-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Folk Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my740djfks0at",
+      "artist": "Coldplay",
+      "album": "A Rush Of Blood To The Head",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002歐版(7243 5 40504 2 8)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Alt-Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my740djfvp4wt",
+      "artist": "The Band",
+      "album": "The Band",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000美版(7243 5 25389 2 8)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Folk Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my740djfuqtez",
+      "artist": "Asian Dub Foundation",
+      "album": "Tank",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2005日版(VJCP-68730)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Dub"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "my740djf6dc0n",
+      "artist": "The Beatles",
+      "album": "Beatles for Sale",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1987日版(CP32-5324)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Europop"
       ],
       "reserved": false
     }
