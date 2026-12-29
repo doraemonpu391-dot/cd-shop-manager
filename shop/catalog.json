@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:03:31.374Z",
+  "generatedAt": "2026-12-29T10:31:12.027Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -2095,28 +2095,6 @@
       ],
       "subgenres": [
         "Pop Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "mty235ertn2u8",
-      "artist": "Mariah Carey",
-      "album": "MTV Unplugged EP",
-      "price": "200",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "1992日版(SRCS 5912)，含英、日文歌詞解說",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "Contemporary R&B"
       ],
       "reserved": false
     },
@@ -5655,28 +5633,6 @@
       "reserved": false
     },
     {
-      "id": "mwc4pfn995oiq",
-      "artist": "Молчат Дома (Molchat Doma)",
-      "album": "Этажи (Etazhi)",
-      "price": "650",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2020美版(SBR-3037)，全新未拆封",
-      "sideLabel": false,
-      "hasImage": true,
-      "regions": [
-        "西洋"
-      ],
-      "genres": [
-        "Rock"
-      ],
-      "subgenres": [
-        "Post Punk"
-      ],
-      "reserved": false
-    },
-    {
       "id": "mwc4pfn98aony",
       "artist": "Eric Clapton",
       "album": "Slowhand",
@@ -9031,28 +8987,6 @@
       ],
       "subgenres": [
         "Classic Rock"
-      ],
-      "reserved": false
-    },
-    {
-      "id": "my740djbt8t2m",
-      "artist": "宇多田ヒカル",
-      "album": "Distance",
-      "price": "300",
-      "origPrice": "",
-      "noPromo": false,
-      "gift": false,
-      "notes": "2001日版(TOCT-24601)",
-      "sideLabel": true,
-      "hasImage": true,
-      "regions": [
-        "日本"
-      ],
-      "genres": [
-        "Pop"
-      ],
-      "subgenres": [
-        "J-pop"
       ],
       "reserved": false
     },
