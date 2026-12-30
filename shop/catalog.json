@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:28:36.457Z",
+  "generatedAt": "2026-12-30T11:55:10.077Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9163,6 +9163,204 @@
       ],
       "subgenres": [
         "Europop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mya2vn2b5c6fv",
+      "artist": "David Bowie",
+      "album": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "price": "550",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996日版(TOCP-8864)，日版限定Bonus Track，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Glam Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mya2vn2cmapq4",
+      "artist": "Gliss",
+      "album": "Langsom Dans",
+      "price": "150",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2013台版(WWRD142)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Shoegaze"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mya2vn2csf9y8",
+      "artist": "Janet Jackson",
+      "album": "The Velvet Rope",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998台版(7243 8 47026 2 5)，2CD",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "New Jack Swing"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mya2vn2cn3w76",
+      "artist": "Jamiroquai",
+      "album": "Emergency on Planet Earth",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1993歐版(474069 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Smooth Jazz"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mya2vn2cnmapv",
+      "artist": "Marilyn Manson",
+      "album": "Holy Wood (In the Shadow of the Valley of Death)",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000台版(490 850-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Industrial Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mya2vn2c0lwlf",
+      "artist": "Eminem",
+      "album": "The Eminem Show",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2002台版(493291-2)，CD+DVD，含中文歌詞",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Hip-Hop/R&B"
+      ],
+      "subgenres": [
+        "Hardcore Hip Hop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mya2vn2c8evtu",
+      "artist": "Vampire Weekend",
+      "album": "Vampire Weekend",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2008日版(WPCB-10048)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mya2vn2c27w20",
+      "artist": "空氣公團",
+      "album": "空氣公團作品集",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2008台版(GUT-2207)",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "日本"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "J-pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mya2vn2ceixpn",
+      "artist": "Bon Jovi",
+      "album": "Greatest Hits",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2010台版(275233-6)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Pop Rock"
       ],
       "reserved": false
     }
