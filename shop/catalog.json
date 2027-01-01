@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:33:16.990Z",
+  "generatedAt": "2027-01-01T10:54:14.277Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9361,6 +9361,204 @@
       ],
       "subgenres": [
         "Pop Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mycvkzcb8hjyp",
+      "artist": "The La's",
+      "album": "The La's",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2001台版(549 566-2)",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mycvkzcdhua6r",
+      "artist": "Massive Attack",
+      "album": "Mezzanine",
+      "price": "500",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998日版(VJCP-25360)，日版限定Bonus Track，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Trip Hop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mycvkzcdry8oc",
+      "artist": "Massive Attack",
+      "album": "Protection",
+      "price": "250",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994荷版(7243 8 39883 2 7)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Trip Hop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mycvkzcdzf50y",
+      "artist": "The Rolling Stones",
+      "album": "Sticky Fingers",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994美版(7243-8-39525-2-6)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Classic Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mycvkzcd860oz",
+      "artist": "Daft Punk",
+      "album": "Discovery",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2001歐版(8496062)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "French House"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mycvkzcdx2k3b",
+      "artist": "Shawn Colvin",
+      "album": "A Few Small Repairs",
+      "price": "200",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996歐版(484327 2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Folk Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mycvkzcdknhxu",
+      "artist": "Whitney Houston",
+      "album": "My Love Is Your Love",
+      "price": "120",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998美版(07822-19037-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Contemporary R&B"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mycvkzcdyvaoe",
+      "artist": "Wilco",
+      "album": "Summerteeth",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1999德版(9362-47282-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Indie Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "mycvkzcdgdc4v",
+      "artist": "Alanis Morissette",
+      "album": "So-Called Chaos",
+      "price": "100",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2004台版(936248555 2)，含台版紙盒、中文歌詞解說小海報",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Alt-Rock"
       ],
       "reserved": false
     }
