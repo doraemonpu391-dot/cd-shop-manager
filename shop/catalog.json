@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T12:37:19.958Z",
+  "generatedAt": "2027-01-02T12:50:58.477Z",
   "items": [
     {
       "id": "mr6uytd0a8azc",
@@ -9537,6 +9537,204 @@
       ],
       "subgenres": [
         "Alt-Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "myef6yeafhy5u",
+      "artist": "Brian Eno",
+      "album": "Ambient 1: Music for Airports",
+      "price": "450",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "加版(0777 7 87185 2 9)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Electronic"
+      ],
+      "subgenres": [
+        "Ambient"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "myef6yebn03xw",
+      "artist": "Madonna",
+      "album": "Music",
+      "price": "400",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2000日版(WPCR-10900)，日版初回盤、限定Bonus Track，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Dance-Pop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "myef6yeb2grkb",
+      "artist": "Janis Joplin",
+      "album": "Pearl",
+      "price": "300",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1984美版(CK 30322)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Blues Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "myef6yebuxrti",
+      "artist": "Stevie Wonder",
+      "album": "Song Review: A Greatest Hits Collection",
+      "price": "150",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1996歐版(530 757-2)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Funk/Soul"
+      ],
+      "subgenres": [
+        "Soul"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "myef6yebbgrw3",
+      "artist": "The Smashing Pumpkins",
+      "album": "Mellon Collie and the Infinite Sadness",
+      "price": "550",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1995日版(VJCP-25203・4)，含英、日文歌詞解說",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Rock"
+      ],
+      "subgenres": [
+        "Alt-Rock"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "myef6yebkl4wk",
+      "artist": "王靖雯",
+      "album": "迷",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1994台版(70036)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "華語"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Mandopop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "myef6yebmh8tr",
+      "artist": "王菲",
+      "album": "唱遊",
+      "price": "600",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "1998台版(ED8012-1)，2CD，附件完整",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "華語"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Mandopop"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "myef6yeb0oqud",
+      "artist": "Bruno Mars",
+      "album": "Unorthodox Jukebox",
+      "price": "500",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2012日版(WPCR-14711)，含英、日文歌詞解說",
+      "sideLabel": true,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Contemporary R&B"
+      ],
+      "reserved": false
+    },
+    {
+      "id": "myef6yebovuy4",
+      "artist": "Bruno Mars",
+      "album": "Doo-Wops & Hooligans",
+      "price": "350",
+      "origPrice": "",
+      "noPromo": false,
+      "gift": false,
+      "notes": "2011歐版(7567883325)",
+      "sideLabel": false,
+      "hasImage": true,
+      "regions": [
+        "西洋"
+      ],
+      "genres": [
+        "Pop"
+      ],
+      "subgenres": [
+        "Contemporary R&B"
       ],
       "reserved": false
     }
